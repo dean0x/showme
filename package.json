@@ -44,7 +44,7 @@
     "eslint": "^9.17.0",
     "tsx": "^4.20.0",
     "typescript": "^5.8.0",
-    "vitest": "^3.2.4"
+    "vitest": "^5.1.0"
   },
   "keywords": [
     "mcp",
